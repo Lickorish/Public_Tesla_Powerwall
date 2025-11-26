@@ -1,0 +1,45 @@
+# Environment variables (contains secrets)
+.env
+.env.local
+.env.production
+
+# Database files (contain tokens and user data)
+*.db
+*.sqlite
+*.sqlite3
+schedules.db
+
+# Private keys (Tesla command signing)
+*.pem
+*.key
+private/
+
+# Node modules
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build outputs
+dist/
+build/
+
+# Test coverage
+coverage/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
